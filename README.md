@@ -18,12 +18,12 @@ bzw.
 https://picaxe.com/rtttl-ringtones-for-tune-command/
 
 ##Installation und Ausführung
-
+```
 python3 -m venv .venv
 source .venv/bin/activate
 pip install sounddevice
 python3 rtttl_play.py
-
+```
 -----------------------------------------------------------
 #RTTTL (RingTone Text Transfer Language) Player for Python
 
@@ -41,9 +41,9 @@ and
 https://picaxe.com/rtttl-ringtones-for-tune-command/
 
 ##Installation and Execution
-
+```
 python3 -m venv .venv
 source .venv/bin/activate
 pip install sounddevice
 python3 rtttl_play.py
-
+```
